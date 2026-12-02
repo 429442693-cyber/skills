@@ -1,0 +1,43 @@
+/* Inline queries size each label to its text; edit/dialog forms retain their column alignment. */
+html[data-ui-profile='huixin'] .hx-page-content .el-form--inline:not(.el-form--label-top) {
+ column-gap:20px;
+ > .el-form-item > .el-form-item__label,
+ > .el-form-item > .el-form-item__label-wrap > .el-form-item__label {
+   width:auto !important; min-width:0; flex:0 0 auto; padding-right:12px;
+   justify-content:flex-start; white-space:nowrap;
+ }
+ > .el-form-item > .el-form-item__label-wrap { margin-left:0 !important; }
+}
+
+/* A query and its adjacent commands share one control row, without hidden form margins. */
+html[data-ui-profile='huixin'] .hx-page-content :is(.toolbar-row,.hx-aligned-toolbar):has(> .el-form--inline) {
+ display:flex; flex-wrap:wrap; align-items:flex-start; gap:12px 20px;
+ > .el-form--inline { flex:1 1 600px; min-width:0; margin:0 !important; padding:0; align-items:center; }
+ > .el-form--inline > .el-form-item { margin:0; }
+ > .toolbar-actions { display:flex; align-items:center; align-self:flex-start; flex-wrap:wrap; gap:12px; min-height:40px; margin:0 0 0 auto !important; }
+ > .toolbar-actions > .el-button,> .el-button { height:40px; margin:0; align-self:flex-start; }
+}
+
+/* Standalone query cards already own 24px bottom padding. */
+html[data-ui-profile='huixin'] .hx-page-content .hx-content-wrap > .el-card__body {
+ > .el-form--inline,
+ > .toolbar-row:has(> .el-form--inline),
+ > .hx-aligned-toolbar:has(> .el-form--inline) { margin-bottom:0 !important; }
+}
+
+/* Queries participate in card flow; absolute command offsets must not escape the card. */
+html[data-ui-profile='huixin'] .hx-page-content .el-form--inline {
+  max-width:100%;
+  > .el-form-item { min-width:0; max-width:100%; }
+  > .hx-query-end { position:static; margin-left:auto; }
+  > .hx-query-action { position:static; }
+}
+
+html[data-ui-profile='huixin'] .hx-bpm-query-popover {
+  max-width:calc(100vw - 48px);
+  .el-form-item { display:flex; flex-direction:column; align-items:stretch; margin-bottom:16px; }
+  .el-form-item__content { min-width:0; width:100%; margin-left:0 !important; }
+  .el-select,.el-input,.el-date-editor { width:100% !important; max-width:100%; min-width:0 !important; }
+  .el-form-item__content > .flex { flex-wrap:wrap; gap:12px; }
+  .el-button { margin:0; }
+}

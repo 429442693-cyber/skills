@@ -1,0 +1,20 @@
+/* Confirmed Huixin list contract: headers, values, selection and actions are left aligned. */
+html[data-ui-profile='huixin'] {
+ .el-table :is(th,td).el-table__cell > .cell { text-align:left !important; }
+ .el-table .el-table-column--selection > .cell,
+ .el-table .hx-table-actions > .cell { justify-content:flex-start !important; text-align:left !important; }
+ .el-table .hx-table-actions :is(.row-actions,.operation-buttons,.action-buttons,.flex),
+ .hx-tree-main .hx-user-row-actions { justify-content:flex-start !important; text-align:left !important; }
+ .el-table :is(th,td).hx-table-actions > .cell { padding-inline:16px !important; }
+ /* Loading directives may set inline position:relative; keep the native header anchored to its card. */
+ .hx-header-tabs-card .hx-card-header-tabs { position:static !important; }
+ .hx-tree-panel-body :is(.el-card,.el-card__body) { overflow:visible !important; border-radius:0; }
+ .hx-tree-panel-body .dept-tree__search { flex:none; padding:2px; margin:-2px -2px 18px; overflow:visible; }
+ .hx-tree-panel-body .dept-tree__search .el-input { margin-bottom:0; overflow:visible; }
+ .hx-tree-panel-body .dept-tree__search .el-input__wrapper { border-radius:8px; overflow:visible; }
+ .el-tabs__item .el-badge { display:inline-flex; align-items:center; vertical-align:middle; line-height:1; }
+ .el-tabs__item .el-badge__content { position:static; transform:none; top:auto; right:auto; display:inline-flex; align-items:center; justify-content:center; vertical-align:middle; line-height:18px; height:18px; min-width:18px; }
+ :is(.home-page,.hx-home-page) .task-list .task-item { padding:12px 0; margin:0; }
+ :is(.home-page,.hx-home-page) .task-list .task-item:first-child { padding-top:0; }
+ :is(.home-page,.hx-home-page) .task-list .task-item > .el-divider { margin:12px 0 0; }
+}

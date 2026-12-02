@@ -1,0 +1,74 @@
+{
+  "scope": "Owned component fixture, not production UI",
+  "results": [
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "searchWidth": 256,
+      "searchHeight": 40,
+      "queryButtonHeight": 40,
+      "rowButtonHeight": 32,
+      "normalRow": 56.5,
+      "compactRow": 44,
+      "multiRow": 93.890625,
+      "actionGap": "12px",
+      "darkSurface": "rgba(12, 41, 59, 0.94)",
+      "darkGradient": "linear-gradient(110deg, rgb(0, 108, 135), rgb(0, 127, 150))",
+      "overflow": false
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "searchWidth": 256,
+      "searchHeight": 40,
+      "queryButtonHeight": 40,
+      "rowButtonHeight": 32,
+      "normalRow": 56.5,
+      "compactRow": 44,
+      "multiRow": 93.890625,
+      "actionGap": "12px",
+      "darkSurface": "rgba(12, 41, 59, 0.94)",
+      "darkGradient": "linear-gradient(110deg, rgb(0, 108, 135), rgb(0, 127, 150))",
+      "overflow": false
+    },
+    {
+      "viewport": [
+        1600,
+        900
+      ],
+      "searchWidth": 256,
+      "searchHeight": 40,
+      "queryButtonHeight": 40,
+      "rowButtonHeight": 32,
+      "normalRow": 56.5,
+      "compactRow": 44,
+      "multiRow": 93.890625,
+      "actionGap": "12px",
+      "darkSurface": "rgba(12, 41, 59, 0.94)",
+      "darkGradient": "linear-gradient(110deg, rgb(0, 108, 135), rgb(0, 127, 150))",
+      "overflow": false
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "searchWidth": 256,
+      "searchHeight": 40,
+      "queryButtonHeight": 40,
+      "rowButtonHeight": 32,
+      "normalRow": 56.5,
+      "compactRow": 44,
+      "multiRow": 93.890625,
+      "actionGap": "12px",
+      "darkSurface": "rgba(12, 41, 59, 0.94)",
+      "darkGradient": "linear-gradient(110deg, rgb(0, 108, 135), rgb(0, 127, 150))",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,5 +1,5 @@
 interface:
-  display_name: "新慧新 UI"
+  display_name: "慧新 UI · 框架、组件与主题"
   short_description: "完整复用慧新 PC UI，固定框架组件、一键替换主题色"
   default_prompt: "使用 $new-huixin-ui 按三层规范迁移或走查目标 PC 系统；保留功能和操作逻辑，复用当前框架与组件，仅在颜色层替换主题，并验证实际页面与交互。"
 policy:

@@ -1,0 +1,113 @@
+{
+  "version": "2026-12-02",
+  "profile": "huixin-v2",
+  "rules": [
+    {
+      "id": "HX-P01",
+      "failure": "搜索输入框吃掉整行剩余宽度",
+      "assertion": "仅查询输入设256px基准、200px可读下限、320px常规上限；同时约束wrapper与控件flex-grow，右工具组吸收剩余宽度。弹窗输入仍按自己的布局填满字段，不能全站输入max-width320。验证不同PC宽度和长placeholder。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P02",
+      "failure": "只有单行数据却出现高大空行",
+      "assertion": "行高依赖内容预算：文本/控件最高值+padding+边框；不能混用40px按钮、32px上下总padding和56px行目标。普通行内操作32px，普通padding上下12px；边框模型允许约1px差异。紧凑44px时上下padding收至4px，不能保留大行padding。多行内容自然长高。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P03",
+      "failure": "变量是浅蓝，画面仍显示深灰边",
+      "assertion": "查最终computed border/box-shadow及样式来源；Element Plus常用内阴影描边，不能只修改border-color。默认边#C3DAE6、hover#8CB6C9，避免双描边。保留focus、invalid、disabled语义。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P04",
+      "failure": "按钮与搜索框高低不齐",
+      "assertion": "同一查询行实际可见外框均40px；已明确紧凑模式时整组36px；测outer wrapper，不测隐藏原生input。行内32px属于独立密度，不混进查询栏。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P05",
+      "failure": "只有当前菜单被换成新图标",
+      "assertion": "按权限盘点完整菜单及弹窗图标；业务实体单色实心SVG/currentColor，控制方向符可统一细线。宽高相同不代表笔画风格相同。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P06",
+      "failure": "主卡片外框接近，内部控件还是旧主题",
+      "assertion": "验证共享组件和库适配层真实消费新版token；不以更改CSS文件或构建通过宣称视觉接入完成。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P07",
+      "failure": "操作按钮挤在一起或贴右边",
+      "assertion": "组gap12、整体左对齐、末列安全内距28；保持button/link原语义。内边距属于单元格，不能被sticky操作列覆盖成0。 flex gap与旧margin不可叠加；普通文字、数量、状态与操作均左对齐；序号/选择列有独立内距预算。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P08",
+      "failure": "弹窗只改圆角和背景，字段仍松散灰重",
+      "assertion": "头20×24、体24、尾16×24，字段gap20、label gap8；按字段选适合宽度，不给所有复杂窗统一480。日期、下拉、tooltip与dialog同步主题。 PC弹窗四周24px安全边、全屏取消普通上限；36px真实关闭按钮有名称、键盘和离线图标。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P09",
+      "failure": "两种空白混为一谈",
+      "assertion": "清除过度行高与重复padding；保留合理卡片留白、字段分组、空态呼吸空间。不得删除模块或把所有padding设0。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P10",
+      "failure": "旧案例的业务改动被当成通用UI规则",
+      "assertion": "不因换皮删除当前系统列表工具、字段或业务入口；人资中归档、待入职等筛选规则不迁移到LIMS。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P11",
+      "failure": "缩放看着相近，真实布局仍不同",
+      "assertion": "记录并统一有效展示比例后比较；computed样式和物理截图分别说明，不能仅靠缩放“通过”。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P12",
+      "failure": "代码检查通过便停止浏览器复测",
+      "assertion": "资产校验、组件示例浏览器测试、宿主真实UI与业务E2E分别交付；不以其中之一推定其余已通过。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    },
+    {
+      "id": "HX-P13",
+      "failure": "弹窗已半透明但依然是灰色实板、内部卡片还是旧材质",
+      "assertion": "使用dialog-*专用角色，24px本体/4px遮罩模糊；同步内部卡片/标题/输入/尾部并裁切圆角；颜色仅在主题层，真实文字不能穿透。",
+      "contract": "02-components.md",
+      "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
+    }
+  ],
+  "record": [
+    "route",
+    "role",
+    "theme",
+    "profile",
+    "viewport",
+    "browserZoom",
+    "presentationScale",
+    "devicePixelRatio",
+    "token",
+    "computedValue",
+    "renderedBox",
+    "winningStyleSource",
+    "actualEvidence"
+  ],
+  "evidenceBoundary": "Static assets and fixture checks do not prove host application compliance."
+}

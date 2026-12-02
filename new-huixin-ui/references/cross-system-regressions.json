@@ -1,0 +1,327 @@
+{
+  "version": "2026-12-02",
+  "profile": "huixin-v2",
+  "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE",
+  "rules": [
+    {
+      "id": "HX-R01",
+      "layer": "framework",
+      "scope": "跨系统",
+      "failure": "双重页面边距与左右不齐",
+      "fix": "页面外边距由唯一容器负责28px；卡片内24px、区块24px、同行16px、主从20px。标题、Tab、卡片共享外边线；不累加父子28px。",
+      "verify": "测量首末内容边与可见外框；展开侧栏和详情后复测。"
+    },
+    {
+      "id": "HX-R02",
+      "layer": "framework",
+      "scope": "LIMS/EAM",
+      "failure": "同行卡片底边错落",
+      "fix": "同行内容使用同一grid行并stretch；多行按实际栅格排布，不能左右独立堆叠后强行给所有卡固定高度。",
+      "verify": "空、有数据、长内容三态比较同排top/bottom和下一排起点。"
+    },
+    {
+      "id": "HX-R03",
+      "layer": "framework",
+      "scope": "跨系统",
+      "failure": "无意义高空行与任务卡过高",
+      "fix": "区分合理呼吸留白和重复padding/margin。行高56/紧凑44为内容预算，混合多行自然增高；任务首项约24px内距，不叠加双层行padding。",
+      "verify": "测内容联合框、上下留白、首行和后续行；不可删模块填平空白。"
+    },
+    {
+      "id": "HX-R04",
+      "layer": "framework",
+      "scope": "跨系统",
+      "failure": "文字角色失序与字号忽大忽小",
+      "fix": "H1 28/600、区块18/600、小标题16/600、正文14、说明12按角色比较；同时核对实际font-family/字重/行高与字体加载。",
+      "verify": "相同角色跨页面、对话框、只读/编辑比对；标题值与输入值应保持层级。"
+    },
+    {
+      "id": "HX-R05",
+      "layer": "framework",
+      "scope": "EAM",
+      "failure": "列表和侧边详情粘连",
+      "fix": "主从间距20px，由父gap负责；两者min-width:0，顶部对齐，长ID可换行或完整读取，不把详情硬压成窄条。",
+      "verify": "打开/关闭详情，长编号及PC三种宽度测量。"
+    },
+    {
+      "id": "HX-R06",
+      "layer": "framework",
+      "scope": "跨系统",
+      "failure": "80%演示尺寸被当成通用尺寸",
+      "fix": "记录viewport、DPR、browserZoom和presentationScale；只有已明确的演示80%，逻辑token不乘0.8。",
+      "verify": "同一条件对比computed与实际包围盒；检查底部高度补偿及弹层定位。"
+    },
+    {
+      "id": "HX-R07",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "查询标签和输入框不在水平中线",
+      "fix": "查询字段组flex align-items:center；label按真实文本宽度，label到控件12px，组间约20px；移除form-item遗留底margin。编辑表单继续自己的标签列规则。",
+      "verify": "测可见label/控件中心和行间距，长中文标签及校验态复测。"
+    },
+    {
+      "id": "HX-R08",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "按钮大小混乱与粘连",
+      "fix": "常规控件40px，整组紧凑查询36px，行内32px；同组外框同高，操作gap12，不用空格拼接按钮。",
+      "verify": "量可见wrapper，不量隐藏input；default/hover/focus/disabled/loading都检查。"
+    },
+    {
+      "id": "HX-R09",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "搜索框无限拉伸吞掉一行",
+      "fix": "查询输入基准256px、常规200至320px；wrapper和控件一起约束flex，长筛选字段按语义可例外。弹窗和编辑表单不能全站max-width320。",
+      "verify": "宽屏剩余空间由工具区吸收；长placeholder及清空按钮可见。"
+    },
+    {
+      "id": "HX-R10",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "新增和列设置位置跨页不一致",
+      "fix": "默认新增/删除/导出等记录操作位于列表工具栏左，列配置/密度等设置在右；查询/重置仍跟随查询条件。按当前项目已确认的工具栏契约迁移，不因视觉调整增删动作。",
+      "verify": "逐列表记录左右分组、权限隐藏后间距；不会只有某一页把新增放查询卡。"
+    },
+    {
+      "id": "HX-R11",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "下拉箭头贴边与高级筛选越界",
+      "fix": "尾部箭头有独立槽位：约16px边距、约40px右内距；浮层内部按内容区100%约束min/max宽度。Teleport使用独立class，不能依赖父选择器。",
+      "verify": "打开真实下拉、日期、多选及高级筛选，检查四边、清除按钮、长选项和滚动。"
+    },
+    {
+      "id": "HX-R12",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "查询尾部定位飘移",
+      "fix": "分类/状态/高级筛选使用原生flex流，允许整组换行；首个尾组可margin-left:auto，不用absolute/right:0绑到错误祖先。",
+      "verify": "改变PC宽度、侧栏、条件与选项长度；字段/查询handler不变。"
+    },
+    {
+      "id": "HX-R13",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "收起筛选时偷偷清空条件",
+      "fix": "如采用首行+展开查询，隐藏字段的值和条件继续存在，已应用条件可识别；展开/收起保留查询、重置和键盘顺序。",
+      "verify": "高级条件选非首项后收起查询、重开验证值与请求，不仅看按钮。"
+    },
+    {
+      "id": "HX-R14",
+      "layer": "components",
+      "scope": "慧新profile",
+      "failure": "表头正文和冻结操作列对齐不一致",
+      "fix": "新版慧新表格标题、正文、数值、日期、状态、选择和操作统一左对齐；冻结列相同。覆盖旧右对齐文字；分页与弹窗尾仍右对齐。宇树居中项目规则不混入。",
+      "verify": "逐列测真实内容起点与安全边距；选择/序号列保留单独padding预算。"
+    },
+    {
+      "id": "HX-R15",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "单元格重复padding和冻结列透字",
+      "fix": "td与.cell仅一方负责内容内距；首末安全边距和操作组gap分工明确；sticky列使用不透明主题surface。",
+      "verify": "水平滚动时检查列覆盖、焦点和表头正文边界；混合多行垂直居中。"
+    },
+    {
+      "id": "HX-R16",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "分页与导出错位或被裁切",
+      "fix": "分页/导出同组align-items:center，移除组合后的pagination原生上margin；测total、size、prev/next、jump完整联合框，紧容器减pager-count而非删能力。",
+      "verify": "切每个Tab及真实多页后pager框完全在owner内容框内。"
+    },
+    {
+      "id": "HX-R17",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "Tab仍是下划线链接或多余底色条",
+      "fix": "使用既有标签按钮组件，共享选中/hover/focus状态，不另附底色条；保留hash、方向键和脏值确认。",
+      "verify": "鼠标/键盘切换每个Tab，长页签局部横滚和首控件间距。"
+    },
+    {
+      "id": "HX-R18",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "慢加载时Tab跑到别处",
+      "fix": "排查v-loading写入position:relative造成定位祖先变化；稳定标题行或仅内容pane遮罩，标题右Tab保持24px安全边。",
+      "verify": "加载前、慢响应中、成功/失败后比较同一Tab坐标；模拟标SIMULATED。"
+    },
+    {
+      "id": "HX-R19",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "消息Tab比通知多内容导致底部消失",
+      "fix": "按各Tab预留标题、历史入口、列表、间距及分页预算；fixed区flex:none，列表flex:1/min-height:0。消息5条时可增加卡片/栅格高度，不用hidden遮分页。",
+      "verify": "每个Tab真实多页，1366/1600/1920检查完整分页与历史入口；440/492不是通用高度。"
+    },
+    {
+      "id": "HX-R20",
+      "layer": "components",
+      "scope": "EAM/HR",
+      "failure": "树分类搜索框四边被截断",
+      "fix": "检查祖先overflow、无框ContentWrap圆角继承、负margin和mask；搜索框焦点环完整，树有可读最小宽度或合理图标轨道+浮层。",
+      "verify": "展开收起树、长分类与focus，不能把文字压成逐字竖排。"
+    },
+    {
+      "id": "HX-R21",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "徽标漂浮与文本基线不齐",
+      "fix": "独立计数徽标走正常文档流、align-items:center；覆盖错误absolute偏移，仅作用于该用途，不影响顶栏通知角标。",
+      "verify": "单/多位计数与无计数状态，加载切换不偏移。"
+    },
+    {
+      "id": "HX-R22",
+      "layer": "components",
+      "scope": "EAM",
+      "failure": "弹窗灰色实板而非淡蓝毛玻璃",
+      "fix": "本体24px blur+saturate115%、mask4px blur；颜色通过dialog-*角色，内部标题/字段/卡片/尾同步，文字清晰且不可穿透背景文字。",
+      "verify": "实际背景复杂度下查看浅深主题和backdrop不支持的实底降级。"
+    },
+    {
+      "id": "HX-R23",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "弹窗过高、关闭按钮过小或全屏失败",
+      "fix": "头20×24、体24、尾16×24；四周24px安全距，body独立滚动，header/footer不收缩；关闭/全屏命中区36、图标18且有名称。全屏清普通max尺寸。",
+      "verify": "长内容、校验、展开分组、全屏往返、Esc与焦点返回，底部按钮始终可达。"
+    },
+    {
+      "id": "HX-R24",
+      "layer": "components",
+      "scope": "HR",
+      "failure": "弹窗长题目、附件或上传说明撑破",
+      "fix": "标题/文件/题干min-width:0并按语义换行，保留日期、编辑器和上传控件真实尺寸；白色提示底用足够深的文字，不延用浅色字。",
+      "verify": "长中英、错误说明、上传有文件、只读态完整读取及键盘焦点。"
+    },
+    {
+      "id": "HX-R25",
+      "layer": "components",
+      "scope": "跨系统",
+      "failure": "只有菜单一个图标更新或使用emoji",
+      "fix": "完整枚举权限菜单及页内/弹窗图标。业务单色实心SVG/currentColor，普通18/菜单19，控制符可统一线性；使用离线可用资产。",
+      "verify": "核对尺寸、线性/实心角色、选中/禁用和离线加载，不用统一宽高冒充统一风格。"
+    },
+    {
+      "id": "HX-R26",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "配置拖动图标位置与含义不清",
+      "fix": "首页配置采用四向移动箭头在右上12px、36px命中区；保留拖动/上移/下移/resize原能力，不能以同一图标误代不同动作。",
+      "verify": "键盘/拖拽、第一/末卡边界、取消及保存恢复。"
+    },
+    {
+      "id": "HX-R27",
+      "layer": "theme",
+      "scope": "跨系统",
+      "failure": "描边看似改色实际仍灰重",
+      "fix": "读取最终border和box-shadow及winning source；Element Plus内阴影同步；一层轻边/弱阴影，不能叠两道。",
+      "verify": "默认/hover/focus/error/disabled在浅深模式检查最终渲染。"
+    },
+    {
+      "id": "HX-R28",
+      "layer": "theme",
+      "scope": "跨系统",
+      "failure": "只换卡片外壳内部仍旧主题",
+      "fix": "主题变量映射到实际库与Teleport弹层、日期、tooltip、空态、冻结列；不以token存在或构建通过当接入。",
+      "verify": "跨页同角色对比computed颜色、字体和边界，检查局部深色与系统切换。"
+    },
+    {
+      "id": "HX-R29",
+      "layer": "theme",
+      "scope": "跨系统",
+      "failure": "预警白底但字体与语义丢失",
+      "fix": "预警类型用玻璃白/深色对应表面与红紧急、黄关注、蓝提醒文字，总数红；普通状态按既有语义角色，不能把所有标签全刷同色。",
+      "verify": "各状态有文字/图形辅助，不只颜色识别；对比度与禁用分开。"
+    },
+    {
+      "id": "HX-R30",
+      "layer": "theme",
+      "scope": "跨系统",
+      "failure": "一键换色却改变布局或业务语义色",
+      "fix": "品牌色仅在theme层，framework/components同内容；红黄绿蓝语义与统计系列独立，浅主色转可读操作深色。",
+      "verify": "导出至少默认/另一品牌/浅主色，结构文件哈希一致；真实控件另做视觉验收。"
+    },
+    {
+      "id": "HX-R31",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "深色图表仍白底、坐标和图例发灰",
+      "fix": "图表卡、图例、坐标、网格、tooltip同步主题；图区约260、环图200为基线，长图例自然布局；保持单位、范围、缺失和零值含义。",
+      "verify": "真实浅深、tooltip、零/缺失/错误、图表切换与数据表入口。"
+    },
+    {
+      "id": "HX-R32",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "单个实验室堆叠柱居中但空白过多",
+      "fix": "单类别可复用已有统计摘要分支呈现3种状态卡；多实验室保留堆叠图，类型变更以能力和口径为准，不造样本填空。",
+      "verify": "1类别、多类别、零/空、错误分别验数值与分类，截图不代替口径检查。"
+    },
+    {
+      "id": "HX-R33",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "报告更正详情冗长且主次不清",
+      "fix": "每次记录独立分组，18px标题和状态，短字段两列、长原因整行，冻结审批可折叠，关联报告按统一action文字。",
+      "verify": "有数据多记录、长原因、折叠与报告跳转，不删除审计信息。"
+    },
+    {
+      "id": "HX-R34",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "报告模板头部割裂且编辑区过矮",
+      "fix": "模板/基于/最新/本次版本合并紧凑总览，同角色值16/500，label14/600；总览、基本信息和设计器边线一致。编辑器面板可折叠，保留预览保存。",
+      "verify": "长名称、校验、组件库/属性收起、纸张切换；打印A4和报告正文排版不随chrome换皮。"
+    },
+    {
+      "id": "HX-R35",
+      "layer": "components",
+      "scope": "LIMS",
+      "failure": "列布局按钮漂在筛选左下",
+      "fix": "留样列表列设置归工具栏右，复用AdaptiveTable公开事件/方法并消除重复入口；保留列偏好。",
+      "verify": "开列设置、切列、刷新/新字段和权限状态，不能只移动静态假按钮。"
+    },
+    {
+      "id": "HX-R36",
+      "layer": "framework",
+      "scope": "HR",
+      "failure": "嵌入培训页双重边距和高度溢出",
+      "fix": "复用真实子前端、theme继承与单一边距；计算外壳header/Tab/footer实际高度再分配iframe；开发proxy不等于生产路由配置。",
+      "verify": "直接页/嵌入页、浅深、刷新深链、真实构建部署；不因分支push宣布已上线。"
+    },
+    {
+      "id": "HX-R37",
+      "layer": "framework",
+      "scope": "HR",
+      "failure": "把实例卡片高度推广成全站定值",
+      "fix": "员工首页自助224、百科min224灵活高度、消息5条56等仅本页预算；学习双卡按实际PC可用宽度>=960，340为当前实例。",
+      "verify": "真实数据与各Tab分页、PC三档；允许页面纵滚而非裁掉内容。"
+    },
+    {
+      "id": "HX-R38",
+      "layer": "workflow",
+      "scope": "跨系统",
+      "failure": "UI换皮顺手改业务规则或用demo代替系统",
+      "fix": "保留路由/API/auth/权限/字段/事件和持久化；HR待入职/50天转正/证明等仍项目契约，不迁移到别系统。",
+      "verify": "原功能清单映射，mock/只读/静态分别声明；真实回读才支持业务结论。"
+    },
+    {
+      "id": "HX-R39",
+      "layer": "workflow",
+      "scope": "跨系统",
+      "failure": "只修截图一处便宣布全局解决",
+      "fix": "从共享组件和使用页清单归因，原页+每个不同容器/权限/状态实例复测，保留before/after、测量和运行版本。",
+      "verify": "真实菜单枚举二级页/Tab/dialog/drawer，不将无权限/无数据/接口错误都记空态。"
+    },
+    {
+      "id": "HX-R40",
+      "layer": "workflow",
+      "scope": "跨系统",
+      "failure": "骨架屏、台账全绿或上传成功冒充验收",
+      "fix": "等可观察数据就绪后截图；构建/静态/台账/UI/业务E2E/部署分别结论。保留未测、阻断和人工否；读取真实运行版本。",
+      "verify": "截图实际查看，模拟标SIMULATED，部署URL与版本独立回读。"
+    }
+  ]
+}

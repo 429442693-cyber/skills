@@ -1,0 +1,42 @@
+/* Heading roles are shared; unframed page headers never paint a second canvas. */
+html[data-ui-profile='huixin'] {
+  --ui-font-dialog:20px;
+  .hx-page-title,
+  .hx-page-content h1,
+  :is(.hx-hr-page-header,.hx-role-page-header,.sp-ph,.tnm-header,.da-header,.employee-attendance-page) > :is(h1,h2),
+  .hx-training-page :is(.page-title,.tn-title,.qb-title,.mc-title,.mp-title,.lh-greeting-title,.mydata-title,.da-title) {
+    font-size:var(--ui-font-title) !important;
+    line-height:36px !important;
+    font-weight:600 !important;
+    color:var(--ui-text-heading);
+    margin:0;
+  }
+  .el-card__header .card-header > :is(span,h2,h3),
+  :is(.hx-card-heading,.lh-block-title,.mydata-block-title,.tn-card-title,.exam-card-title) {
+    font-size:var(--ui-font-section);
+    line-height:26px;
+    font-weight:600;
+    color:var(--ui-text-heading);
+  }
+  .el-dialog__title,.el-drawer__title,.hx-dialog-title {
+    font-size:var(--ui-font-dialog);
+    line-height:28px;
+    font-weight:600;
+  }
+  :is(.hx-hr-page-header,.hx-role-page-header,.sp-ph,.tnm-header,.da-header,.lh-greeting,.mc-header,.mp-header,.mydata-header) {
+    background:transparent;
+    box-shadow:none;
+  }
+  .lh-greeting-right {
+    background:transparent;
+    border-color:transparent;
+    box-shadow:none;
+  }
+  .el-card > .el-card__header { background:transparent; }
+  /* A framed training document inherits its host canvas instead of covering its gradient. */
+  &:has(.hx-training-embedded) {
+    background:transparent;
+    body,#app { background:transparent; }
+    .hx-training-embedded,.hx-training-embedded .hx-page-content { background:transparent; }
+  }
+}

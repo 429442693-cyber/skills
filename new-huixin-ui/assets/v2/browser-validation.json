@@ -1,0 +1,201 @@
+{
+  "viewports": 4,
+  "themes": 3,
+  "themeInvariant": true,
+  "interactions": "tabs, keyboard navigation, theme, dialog, escape, search/empty",
+  "metrics": {
+    "default1600": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(0, 97, 125), rgb(0, 127, 150))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "default1920": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(0, 97, 125), rgb(0, 127, 150))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "default1440": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(0, 97, 125), rgb(0, 127, 150))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "default1366": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(0, 97, 125), rgb(0, 127, 150))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "purple1600": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(111, 66, 193), rgb(125, 85, 199))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "purple1920": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(111, 66, 193), rgb(125, 85, 199))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "purple1440": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(111, 66, 193), rgb(125, 85, 199))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "purple1366": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(111, 66, 193), rgb(125, 85, 199))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "pale1600": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(102, 119, 127), rgb(104, 120, 127))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "pale1920": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(102, 119, 127), rgb(104, 120, 127))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "pale1440": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(102, 119, 127), rgb(104, 120, 127))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    },
+    "pale1366": {
+      "overflow": false,
+      "card": 136.1875,
+      "button": 40,
+      "sidebar": 232,
+      "bodyFont": "14px",
+      "title": "28px",
+      "border": "16px",
+      "color": "linear-gradient(110deg, rgb(102, 119, 127), rgb(104, 120, 127))",
+      "positions": [
+        211.390625,
+        211.390625,
+        211.390625,
+        211.390625
+      ]
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "新慧新 UI · 跨系统专项走查"
+  short_description: "复查 LIMS、EAM、人力反复出现的前端问题，整合旧四维验收"
+  default_prompt: "使用 $huixin-ui-regression-audit 按PC视角检查目标系统，先枚举全部页面/Tab/弹层，按当前慧新基线及历史防复发规则记录证据、问题、修改方式和未测范围；未经授权不写业务数据。"
+policy:
+  allow_implicit_invocation: true

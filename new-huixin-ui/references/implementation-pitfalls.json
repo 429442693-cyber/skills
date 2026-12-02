@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-04",
+  "version": "2026-12-02",
   "profile": "huixin-v2",
   "rules": [
     {
@@ -26,7 +26,7 @@
     {
       "id": "HX-P04",
       "failure": "按钮与搜索框高低不齐",
-      "assertion": "同一查询行实际可见外框均40px；测outer wrapper，不测隐藏原生input。行内32px属于独立密度，不混进查询栏。",
+      "assertion": "同一查询行实际可见外框均40px；已明确紧凑模式时整组36px；测outer wrapper，不测隐藏原生input。行内32px属于独立密度，不混进查询栏。",
       "contract": "02-components.md",
       "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
     },
@@ -47,7 +47,7 @@
     {
       "id": "HX-P07",
       "failure": "操作按钮挤在一起或贴右边",
-      "assertion": "组gap12、整体右对齐、末列安全内距28；保持button/link原语义。内边距属于单元格，不能被sticky操作列覆盖成0。 flex gap与旧margin不可叠加；普通文字左对齐，数量右对齐；序号/选择列有独立内距预算。",
+      "assertion": "组gap12、整体左对齐、末列安全内距28；保持button/link原语义。内边距属于单元格，不能被sticky操作列覆盖成0。 flex gap与旧margin不可叠加；普通文字、数量、状态与操作均左对齐；序号/选择列有独立内距预算。",
       "contract": "02-components.md",
       "executionStatus": "NOT_RUN_UNTIL_BOUND_TO_HOST_INSTANCE"
     },

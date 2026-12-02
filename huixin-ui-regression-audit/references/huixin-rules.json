@@ -1,0 +1,288 @@
+{
+  "version": "2026-12-02",
+  "designProfile": "huixin-v2",
+  "defaultViewports": [
+    [
+      1600,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1366,
+      768
+    ]
+  ],
+  "rules": [
+    {
+      "id": "HX-F01",
+      "layer": "framework",
+      "name": "PC viewport and scale",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-F02",
+      "layer": "framework",
+      "name": "Single page gutter and key lines",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-F03",
+      "layer": "framework",
+      "name": "Equal card rows and master-detail gap",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-F04",
+      "layer": "framework",
+      "name": "Consistent type roles",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-F05",
+      "layer": "framework",
+      "name": "Available width and local overflow",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C01",
+      "layer": "components",
+      "name": "Control height and button states",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C02",
+      "layer": "components",
+      "name": "Fields and date picker",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C03",
+      "layer": "components",
+      "name": "Left-aligned Huixin table actions; right-aligned pager and dialog footer",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C04",
+      "layer": "components",
+      "name": "Table and identity cell",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C05",
+      "layer": "components",
+      "name": "Tabs, keyboard and dirty state",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C06",
+      "layer": "components",
+      "name": "Monochrome semantic icons",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C07",
+      "layer": "components",
+      "name": "Dialog, portal and focus",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C08",
+      "layer": "components",
+      "name": "Card and tag surfaces",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C09",
+      "layer": "components",
+      "name": "Four-way resize handle",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-C10",
+      "layer": "components",
+      "name": "Composite control states",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-T01",
+      "layer": "theme",
+      "name": "Light semantic palette",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-T02",
+      "layer": "theme",
+      "name": "Complete dark surfaces",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-T03",
+      "layer": "theme",
+      "name": "Theme-only structural invariants",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-T04",
+      "layer": "theme",
+      "name": "Glass material and contrast",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-D01",
+      "layer": "charts",
+      "name": "Chart geometry and palette",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-D02",
+      "layer": "charts",
+      "name": "Real statistics and interactions",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    },
+    {
+      "id": "HX-B01",
+      "layer": "behavior",
+      "name": "Preserved host behavior",
+      "contract": "huixin-pc-acceptance.md",
+      "evidence": [
+        "actual-browser",
+        "screenshot",
+        "measurement-or-operation"
+      ],
+      "execution": "NOT_RUN_UNTIL_BOUND_TO_INSTANCE"
+    }
+  ]
+}
