@@ -1,6 +1,6 @@
 # 统计视图真实浏览器检查
 
-适用：折线、柱/条、饼/环、堆叠、直方图、散点或统计图表与数据表切换。先阅读 Enterprise UI Design 的[统计视图设计决策](../../enterprise-ui-design/references/statistical-views.md)，再将下面的检查绑定到实际页面、角色、接口和数据快照。这里补充四维台账的可观察断言，不改变 `scope.json`、`coverage.json` 或 PASS 规则。
+适用：折线、柱/条、饼/环、堆叠、直方图、散点或统计图表与数据表切换。先阅读 Enterprise UI Design 的[统计视图设计决策](statistics-contract.md)，再将下面的检查绑定到实际页面、角色、接口和数据快照。这里补充四维台账的可观察断言，不改变 `scope.json`、`coverage.json` 或 PASS 规则。
 
 ## 开测前冻结的统计契约
 
